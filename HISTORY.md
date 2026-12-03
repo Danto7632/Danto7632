@@ -28,10 +28,12 @@
 | 2021.03.19 | **2020-2021 KOREA ROBOT CHAMPIONSHIP** | Rising Star Award | FTC 로봇 |
 | 2020.11.28 | **fuse X를 활용한 코딩 경진대회**<br><sub>한밭대학교 총장상</sub> | 은상 |  |
 
-### 교내 · 동양미래대학교 (7)
+### 교내 · 동양미래대학교 (9)
 
 | 일자 | 대회 · 상격 | 결과 | 프로젝트 |
 |:--|:--|:--|:--|
+| 2026.12.02 | **2026 컴퓨터공학부 PCCE 경진대회** | 최우수상 (1등) |  |
+| 2026.12.01 | **2026 캡스톤디자인 소프트웨어개발프로젝트 (졸업작품) 경진대회** | 장려상 | [Qeploy](https://github.com/Dvely) |
 | 2025.12.12 | **2025 스마트 SW 개발 (졸업작품) 경진대회**<br><sub>총장상</sub> | 최우수상 (1등) | [Zivorp](https://github.com/DMU-DebugVisual) |
 | 2025.12.12 | 2025 생성형AI활용개발실무 경진대회<br><sub>총장상</sub> | 우수상 | [PWS](https://github.com/Danto7632/PWS_V3) |
 | 2025.09.20 | 2025 로컬잇슈! 창업캠프 경진대회<br><sub>총장상</sub> | 최우수상 | [LOOPI](https://github.com/Danto7632/LOOPI) |
@@ -103,7 +105,7 @@
 | InRoute (비공개)<br><sub>2026.05.08 ~ 06.19<br>4인</sub> | 고급인공지능 기말 — 실내 내비게이션 서비스 |
 | [mazassumnida #45](https://github.com/mazassumnida/mazassumnida/pull/45)<br><sub>2026.04.13</sub> | 오픈소스 기여 |
 | [AIPOT](https://github.com/Dvely/Dvely_AIPOT)<br><sub>2026.03.27 ~ 04.17<br>4인 · 팀장</sub> | 고급인공지능 중간 — 포커 트레이닝 게임 → Checky Poker로 발전 |
-| **[Qeploy](https://github.com/Dvely)**<br><sub>2026.03.11 ~ 진행중<br>4인 · 팀장</sub> | 한이음 드림업 겸 졸업작품 — 대화형 AI 웹서비스 빌드·배포 플랫폼 · 📄 ACK 2026 논문 (주저자) · npm 배포 (@qeploy/cli · @qeploy/mcp) · Wanted AI Championship 2026 출품 |
+| **[Qeploy](https://github.com/Dvely)**<br><sub>2026.03.11 ~ 진행중<br>4인 · 팀장</sub> | 한이음 드림업 겸 졸업작품 — 대화형 AI 웹서비스 빌드·배포 플랫폼 · 🎖️ 졸업작품 경진대회 장려상 · 📄 ACK 2026 논문 (주저자) · npm 배포 (@qeploy/cli · @qeploy/mcp) · Wanted AI Championship 2026 출품 |
 
 ### 전문학사 3학년 (2025)
 
