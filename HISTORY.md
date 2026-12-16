@@ -13,7 +13,7 @@
 
 | 일자 | 대회 · 상격 | 결과 | 프로젝트 |
 |:--|:--|:--|:--|
-| 2026.09 | OpenAI × AI·SW마에스트로 Codex Impact Workshop<br><sub>OpenAI · AI·SW마에스트로</sub> | 2위 | [ChoiceLens](https://github.com/stop-404/ChoiceLens) |
+| 2026.09.04 | OpenAI × AI·SW마에스트로 Codex Impact Workshop<br><sub>OpenAI · AI·SW마에스트로</sub> | 2위 | [ChoiceLens](https://github.com/stop-404/ChoiceLens) |
 | 2026.01.16 | 2025 Digi-STAR Program in Busan 경진대회<br><sub>디지텍고등직업교육협의회장상</sub> | 우수상 | [xroom](https://github.com/Danto7632/xroom) |
 | 2025.12.29 | 2025 전국 창의코딩 경진대회<br><sub>영남이공대학교 공학기술교육혁신센터장상</sub> | 동상 |  |
 | 2025.12.11 | **2025 스마트 제조 AI Agent 해커톤**<br><sub>Dacon CEO상</sub> | 2등 | [Contexion](https://github.com/Danto7632/Contexion) |
@@ -98,14 +98,14 @@
 |:--|:--|
 | **[Checky Poker](https://github.com/Danto7632/checky-poker)**<br><sub>2026.10 ~ 진행중<br>1인</sub> | 서버 없이 브라우저끼리 P2P로 즐기는 텍사스 홀덤 · LLM 봇 (BYOK) · MIT 오픈소스 — AIPOT에서 발전 |
 | [bathos #39 → #40](https://github.com/taxideftis/bathos/pull/40)<br><sub>2026.09.12</sub> | 오픈소스 기여 — careful-guard 훅이 안전한 git 브랜치 플래그까지 차단하던 문제 [이슈 제보](https://github.com/taxideftis/bathos/issues/39) 후 대소문자 구분 검사로 수정 |
-| [ChoiceLens](https://github.com/stop-404/ChoiceLens)<br><sub>2026.09<br>2인</sub> | OpenAI × 소마 Codex Impact Workshop — 온라인 쇼핑 다크패턴 탐지 Chrome Extension · 🥈 2위 |
+| [ChoiceLens](https://github.com/stop-404/ChoiceLens)<br><sub>2026.09.04<br>2인</sub> | OpenAI × 소마 Codex Impact Workshop — 온라인 쇼핑 다크패턴 탐지 Chrome Extension · 🥈 2위 |
 | [bathos #21](https://github.com/taxideftis/bathos/pull/21)<br><sub>2026.07.17</sub> | 오픈소스 기여 |
-| **[짜잔 Zzazan](https://github.com/zzazan-asm)**<br><sub>2026.05 ~ 운영중<br>3인 · 팀장</sub> | AI·SW 마에스트로 17기 — 기기 내 얼굴인식으로 갤러리 속 아이 사진을 모아주는 앱 · iOS · Android 출시 · 📱 다운로드 1,000 돌파 |
+| **[짜잔 Zzazan](https://github.com/zzazan-asm)**<br><sub>2026.05 ~ 운영중<br>3인 · 팀장</sub> | AI·SW 마에스트로 17기 (2026.12.15 수료) — 기기 내 얼굴인식으로 갤러리 속 아이 사진을 모아주는 앱 · iOS · Android 출시 · 📱 다운로드 4,000 돌파 |
 | [ContextBridge](https://github.com/Danto7632/sw_maestro_ai_study)<br><sub>2026.05.23 ~ 06.13<br>5인</sub> | 소마 Upstage AI 기술교육 — 협업 용어 해석 차이를 짚어주는 Agentic Workflow (FastAPI · LangGraph · Upstage) |
 | InRoute (비공개)<br><sub>2026.05.08 ~ 06.19<br>4인</sub> | 고급인공지능 기말 — 실내 내비게이션 서비스 |
 | [mazassumnida #45](https://github.com/mazassumnida/mazassumnida/pull/45)<br><sub>2026.04.13</sub> | 오픈소스 기여 |
 | [AIPOT](https://github.com/Dvely/Dvely_AIPOT)<br><sub>2026.03.27 ~ 04.17<br>4인 · 팀장</sub> | 고급인공지능 중간 — 포커 트레이닝 게임 → Checky Poker로 발전 |
-| **[Qeploy](https://github.com/Dvely)**<br><sub>2026.03.11 ~ 진행중<br>4인 · 팀장</sub> | 한이음 드림업 겸 졸업작품 — 대화형 AI 웹서비스 빌드·배포 플랫폼 · 🎖️ 졸업작품 경진대회 장려상 · 📄 ACK 2026 논문 (주저자) · npm 배포 (@qeploy/cli · @qeploy/mcp) · Wanted AI Championship 2026 출품 |
+| **[Qeploy](https://github.com/Dvely)**<br><sub>2026.03.11 ~ 진행중<br>4인 · 팀장</sub> | 2026 한이음 드림업 프로젝트 겸 졸업작품 — 대화형 AI 웹서비스 빌드·배포 플랫폼 · 🎖️ 졸업작품 경진대회 장려상 · 📄 ACK 2026 논문 (주저자) · npm 배포 (@qeploy/cli · @qeploy/mcp) · Wanted AI Championship 2026 출품 |
 
 ### 전문학사 3학년 (2025)
 
@@ -155,6 +155,7 @@
 | 일자 | 항목 | 구분 | 비고 |
 |:--|:--|:--|:--|
 | 2026 3회 실기 | **정보처리기사** | 자격증 | 응시 · 결과 대기 |
+| 2026.12.15 | **AI·SW 마에스트로 제17기 수료** | 수료 | 과학기술정보통신부 · 부산센터 · → 짜잔 |
 | 2026.10.26 | **PCCE C++ Lv.4** | 자격증 |  |
 | 2026.10.10 | **TOPCIT** | 인증서 | **수준3** · 577점 |
 | 2026.08.02 | **ACPC 2026 Finals (본선)** | 인증서 |  |
@@ -167,10 +168,11 @@
 | 2021.01.06 ~ 03.19 | **FTC-Qualcomm 장학팀 선정** | 장학증서 | 흔들 골 회수·운송 & 링 회수·발사 로봇 (13인 · 팀장)<br>팀 구성일이 13일의 금요일, 인원도 13명이라 팀명은 '13인의 금요일' |
 
 <details>
-<summary><b>📘 교육 · 캠프 수료 (12)</b></summary>
+<summary><b>📘 교육 · 캠프 수료 (13)</b></summary>
 
 | 일자 | 과정 | 비고 |
 |:--|:--|:--|
+| 2026.11.20 | 2026년 제5회 AI 스마트워크톤<br><sub>서울시립대학교 공동 주최</sub> | 생성형 AI 도구 활용 기업 문제 해결 |
 | 2026.05.15 ~ 05.17 | ASM 제17기 연수생 Design Thinking Workshop (SAP) |  |
 | 2026.02.06 ~ 02.07 | GDGoC Hackathon: ONE WAVE | → reframe |
 | 2025.09.19 ~ 09.20 | 로컬잇슈! 창업캠프 | → LOOPI |
@@ -192,7 +194,7 @@
 ## 🙋 활동 · 리더십
 
 **학사 (2026~)**
-- **AI·SW 마에스트로 부산센터 17기 연수생**
+- **AI·SW 마에스트로 부산센터 17기 수료** (2026.12.15)
 - 전공심화 4학년 1학기 **GPA 4.5/4.5**
 - 한국장학재단 창업기숙사 예비선발
 - 교내 QR출석 (5,662명) & 기숙사 (108명) 프로그램 유지보수 · 기숙사 선발 자동화 프로그램 개발 및 배포
