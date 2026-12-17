@@ -99,13 +99,14 @@
 | **[Checky Poker](https://github.com/Danto7632/checky-poker)**<br><sub>2026.10 ~ 진행중<br>1인</sub> | 서버 없이 브라우저끼리 P2P로 즐기는 텍사스 홀덤 · LLM 봇 (BYOK) · MIT 오픈소스 — AIPOT에서 발전 |
 | [bathos #39 → #40](https://github.com/taxideftis/bathos/pull/40)<br><sub>2026.09.12</sub> | 오픈소스 기여 — careful-guard 훅이 안전한 git 브랜치 플래그까지 차단하던 문제 [이슈 제보](https://github.com/taxideftis/bathos/issues/39) 후 대소문자 구분 검사로 수정 |
 | [ChoiceLens](https://github.com/stop-404/ChoiceLens)<br><sub>2026.09.04<br>2인</sub> | OpenAI × 소마 Codex Impact Workshop — 온라인 쇼핑 다크패턴 탐지 Chrome Extension · 🥈 2위 |
+| **[AI ROI](https://github.com/72offsuit)**<br><sub>2026.08.27 ~ 12.10<br>4인 · 팀장</sub> | 코디세이 AI 응용 경진대회 (팀 72offsuit) — AI 기반 고객 이탈 예측 · 리텐션 ROI 최적화 시스템 · 가상 고객 시뮬레이터 → 쿠폰 대상 예측 → 전략 비교 실험 · 이탈 예측 ROC-AUC 0.871 · [시연 영상](https://www.youtube.com/watch?v=OCNFrLh9E7c) |
 | [bathos #21](https://github.com/taxideftis/bathos/pull/21)<br><sub>2026.07.17</sub> | 오픈소스 기여 |
 | **[짜잔 Zzazan](https://github.com/zzazan-asm)**<br><sub>2026.05 ~ 운영중<br>3인 · 팀장</sub> | AI·SW 마에스트로 17기 (2026.12.15 수료) — 기기 내 얼굴인식으로 갤러리 속 아이 사진을 모아주는 앱 · iOS · Android 출시 · 📱 다운로드 4,000 돌파 |
 | [ContextBridge](https://github.com/Danto7632/sw_maestro_ai_study)<br><sub>2026.05.23 ~ 06.13<br>5인</sub> | 소마 Upstage AI 기술교육 — 협업 용어 해석 차이를 짚어주는 Agentic Workflow (FastAPI · LangGraph · Upstage) |
 | InRoute (비공개)<br><sub>2026.05.08 ~ 06.19<br>4인</sub> | 고급인공지능 기말 — 실내 내비게이션 서비스 |
 | [mazassumnida #45](https://github.com/mazassumnida/mazassumnida/pull/45)<br><sub>2026.04.13</sub> | 오픈소스 기여 |
 | [AIPOT](https://github.com/Dvely/Dvely_AIPOT)<br><sub>2026.03.27 ~ 04.17<br>4인 · 팀장</sub> | 고급인공지능 중간 — 포커 트레이닝 게임 → Checky Poker로 발전 |
-| **[Qeploy](https://github.com/Dvely)**<br><sub>2026.03.11 ~ 진행중<br>4인 · 팀장</sub> | 2026 한이음 드림업 프로젝트 겸 졸업작품 — 대화형 AI 웹서비스 빌드·배포 플랫폼 · 🎖️ 졸업작품 경진대회 장려상 · 📄 ACK 2026 논문 (주저자) · npm 배포 (@qeploy/cli · @qeploy/mcp) · Wanted AI Championship 2026 출품 |
+| **[Qeploy](https://github.com/Dvely)**<br><sub>2026.03.11 ~ 12.01<br>4인 · 팀장</sub> | 2026 한이음 드림업 프로젝트 겸 졸업작품 — 대화형 AI 웹서비스 빌드·배포 플랫폼 · 🎖️ 졸업작품 경진대회 장려상 · 📄 ACK 2026 논문 (주저자) · npm 배포 (@qeploy/cli · @qeploy/mcp) · Wanted AI Championship 2026 출품 |
 
 ### 전문학사 3학년 (2025)
 
@@ -156,7 +157,7 @@
 |:--|:--|:--|:--|
 | 2026 3회 실기 | **정보처리기사** | 자격증 | 응시 · 결과 대기 |
 | 2026.12.15 | **AI·SW 마에스트로 제17기 수료** | 수료 | 과학기술정보통신부 · 부산센터 · → 짜잔 |
-| 2026.10.26 | **PCCE C++ Lv.4** | 자격증 |  |
+| 2026.10.26 | **PCCE C++ Lv.4** | 자격증 | 1000점 (만점) |
 | 2026.10.10 | **TOPCIT** | 인증서 | **수준3** · 577점 |
 | 2026.08.02 | **ACPC 2026 Finals (본선)** | 인증서 |  |
 | 2026.07.15 | 코디세이 프로그래밍 (종합설계) | 인증서 |  |
@@ -212,7 +213,6 @@
 | 2학년 2학기 ~ 3학년 2학기 | 전공튜터링 **튜터** |
 | 2학년 2학기 ~ 3학년 1학기 | 전공동아리 EL **홍보부장** (1학년 2학기 ~ 2학년 1학기 홍보차장) |
 | 1학년 2학기 ~ 2학년 2학기 | **반대표** |
-| 3학년 겨울방학 | 공군 IT개발병 (정보체계개발병) 1차 합격 |
 
 ---
 
