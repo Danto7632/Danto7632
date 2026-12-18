@@ -14,13 +14,12 @@
 - 🏛️ **전시 5회** — KES2024 (COEX) · 산학연협력EXPO (BEXCO) · 한이음 드림업 엑스포 (KINTEX)
 - 🏆 **교외 수상 14회** — 한국연구재단 이사장상 · 한국정보산업연합회장상 · 한국가스기술공사장상
 - 🎖️ **교내 수상 9회** (총장상 6) — 동양미래EXPO 대상 · 졸업작품 경진대회 최우수상 · PCCE 경진대회 최우수상
-- 📜 **자격·인증** — 정보처리산업기사 · TOPCIT 수준3 (577점) · PCCE C++ Lv.4 (1000점) · ACPC 2026 본선
+- 📜 **자격·인증** — 정보처리기사 · 정보처리산업기사 · TOPCIT 수준3 (577점) · PCCE C++ Lv.4 (1000점) · ACPC 2026 본선
 
 ### 🔭 Now
 
 - 📱 [**짜잔**](https://github.com/zzazan-asm) — iOS · Android 운영 중
 - ♠️ [**Checky Poker**](https://github.com/Danto7632/checky-poker) — 오픈소스 개발 중
-- 📝 **정보처리기사** 3회 실기 — 결과 대기
 
 ### 📌 Projects
 
