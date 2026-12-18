@@ -1,7 +1,7 @@
 ## 🦦 김인성 · Inseong Kim
 
 **프로젝트를 끝까지 책임지는, 천재 성장형 올라운더 개발자**  
-**AI·SW 마에스트로 17기** 수료 · 4학년 재학 중 · GPA 4.32/4.5 · 학과 학생회장 · 외주 41건
+**AI·SW 마에스트로 17기** 수료 · 4학년 졸업예정 · GPA 4.32/4.5 · 학과 학생회장 · 외주 41건
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/inseong-kim04)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rlarladlstjd@gmail.com)
@@ -14,7 +14,7 @@
 - 🏛️ **전시 5회** — KES2024 (COEX) · 산학연협력EXPO (BEXCO) · 한이음 드림업 엑스포 (KINTEX)
 - 🏆 **교외 수상 14회** — 한국연구재단 이사장상 · 한국정보산업연합회장상 · 한국가스기술공사장상
 - 🎖️ **교내 수상 9회** (총장상 6) — 동양미래EXPO 대상 · 졸업작품 경진대회 최우수상 · PCCE 경진대회 최우수상
-- 📜 **자격·인증** — 정보처리기사 · 정보처리산업기사 · TOPCIT 수준3 (577점) · PCCE C++ Lv.4 (1000점) · ACPC 2026 본선
+- 📜 **자격·인증** — 정보처리기사 · TOPCIT 수준3 (577점) · PCCE C++ Lv.4 (1000점) · ACPC 2026 본선
 
 ### 🔭 Now
 
