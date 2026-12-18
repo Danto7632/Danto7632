@@ -1,6 +1,6 @@
 ## 🦦 김인성 · Inseong Kim
 
-**프로젝트를 끝까지 책임지는, 천재 성장형 올라운더 개발자**  
+**문제 정의부터 구현까지 주도하는 Product Engineer & TPO 지향 개발자입니다.**  
 **AI·SW 마에스트로 17기** 수료 · 4학년 졸업예정 · GPA 4.32/4.5 · 학과 학생회장 · 외주 41건
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/inseong-kim04)
